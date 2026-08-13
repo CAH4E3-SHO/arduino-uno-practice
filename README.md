@@ -27,3 +27,10 @@ Sketches are written for the Arduino IDE / `arduino-cli`, using the
 [Servo](https://www.arduino.cc/reference/en/libraries/servo/), and
 [MFRC522](https://github.com/miguelbalboa/rfid) libraries depending on the
 module.
+
+## Quick Start
+
+1. Clone repo
+2. Open any module folder
+3. Copy `src/main.ino` into Arduino IDE or use `arduino-cli` with the sketch file
+4. Select **Board: Arduino Uno**, upload
